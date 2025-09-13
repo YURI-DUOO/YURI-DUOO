@@ -1,4 +1,5 @@
-## Hi there 👋
+# I hate this phone
+![26c9a751faefc41019fbc338440339df](https://github.com/user-attachments/assets/8c19cda2-28dd-4b40-9d80-ed4790b83b89)
 
 <!--
 **YURI-DUOO/YURI-DUOO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
